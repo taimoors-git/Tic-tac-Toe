@@ -1,0 +1,94 @@
+*{
+    margin: 0;
+    padding: 0;
+
+}
+header{
+    display: flex;
+    justify-content: center;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    flex-direction: column;
+    align-items: center;
+    background-color: rgba(0, 0, 0, 0.8);
+    color: white;
+}
+body{
+    background-image: url(bg.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+#box{
+    display: grid;
+    grid-template-columns: 100px 100px 100px;
+    grid-template-rows: 100px 100px 100px;
+    margin-top: 50px;
+    justify-content: center;
+}
+.cell{
+    border: 1px solid black;
+    border-radius: 10px;
+    margin: 2px;
+    display: flex;
+    background-color: rgba(0, 0, 0, 0.8);
+    color: white;
+    justify-content: center;
+    align-items: center;
+    font-size: 60px;
+    font-family: cursive;
+    box-shadow: 4px 4px 8px rgba(0,0,0,0.5);
+}
+.cell:hover{
+    box-shadow: 8px 8px 16px rgba(0,0,0,0.8);
+    transform: scale(1.05);
+    background-color: rgba(0, 0, 0, 0.9);
+}
+content{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+#reset{
+    margin-top: 20px;
+    width: 150px;
+    height: 50px;
+    border-radius: 6px;
+    color: white;
+    background-color: rgba(0,0,0,0.7);
+    border: none;
+    font-size: large;
+}
+#reset:hover{
+    background-color: rgba(0,0,0,0.8)
+}
+#prompt{
+    display: none;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    font-size: 200px;
+    margin: 50px;
+    margin-bottom: 100px;
+    font-family: fantasy;
+    color: rgb(255, 0, 0);
+}
+#banner{
+    display: none;
+    font-size: 200px;
+    font-family: fantasy;
+    color: rgb(255, 0, 0);
+}
+#newgame{
+    display: none;
+    margin-top: 20px;
+    width: 150px;
+    height: 50px;
+    border-radius: 6px;
+    color: white;
+    background-color: rgba(0,0,0,0.7);
+    border: none;
+    font-size: large;
+}
+#newgame:hover{
+    background-color: rgba(0,0,0,0.8)
+}
